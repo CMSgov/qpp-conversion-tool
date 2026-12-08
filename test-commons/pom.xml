@@ -16,9 +16,23 @@
 	<description>Utilities to help with testing the application across modules</description>
 
 	<properties>
+		<netty.version>4.1.139.Final</netty.version>
 		<requiredCodeCoverage>0.00</requiredCodeCoverage>
 		<sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/../test-coverage/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
 	</properties>
+
+	<dependencyManagement>
+		<dependencies>
+			<!-- Align AWS SDK transitive codecs on the fixes for CVE-2026-142443, CVE-2026-142444, and CVE-2026-142450. -->
+			<dependency>
+				<groupId>io.netty</groupId>
+				<artifactId>netty-bom</artifactId>
+				<version>${netty.version}</version>
+				<type>pom</type>
+				<scope>import</scope>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
 
 	<build>
 		<plugins>
