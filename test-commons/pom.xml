@@ -16,7 +16,7 @@
 	<description>Utilities to help with testing the application across modules</description>
 
 	<properties>
-		<netty.version>4.1.139.Final</netty.version>
+		<netty.version>4.2.21.Final</netty.version>
 		<requiredCodeCoverage>0.00</requiredCodeCoverage>
 		<sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/../test-coverage/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
 	</properties>
