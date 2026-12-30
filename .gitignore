@@ -16,6 +16,8 @@ bin/
 *.swp
 qrdaToQppAssociations.txt
 local.env
+.opencode
+graphify-out
 
 */.checkstyle
 
@@ -25,6 +27,8 @@ jspm_packages
 
 # Serverless directories
 .serverless
+
+
 
 # Terraform files
 #terraform plan output
